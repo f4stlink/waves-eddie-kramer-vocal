@@ -62,3 +62,4 @@ Set the input drive first and leave it alone. The rest of the strip behaves pred
 Waves and Eddie Kramer Vocal are trademarks of their respective owners. This page is an independent write up and is not affiliated with or endorsed by Waves Audio. Behaviour and available controls depend on the installed version.
 
 <!-- m:0a30b11aff -->
+
